@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study in Poland 2028 — Academic & Career Portfolio Dossier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #FAF8F5;
+      --bg-secondary: #FFFFFF;
+      --bg-accent: #F3EFEA;
+      --text-primary: #1E242B;
+      --text-secondary: #525D6A;
+      --text-muted: #7C8794;
+      --brand-crimson: #9E1B32;
+      --brand-crimson-light: #FDF2F4;
+      --brand-navy: #1B365D;
+      --brand-navy-light: #EEF3F9;
+      --brand-gold: #C58B2A;
+      --brand-gold-light: #FBF6EC;
+      --brand-emerald: #1E6B52;
+      --brand-emerald-light: #EDF7F3;
+      --border-color: #E4DFD7;
+      --shadow-sm: 0 2px 8px rgba(30, 36, 43, 0.04);
+      --shadow-md: 0 8px 24px rgba(30, 36, 43, 0.07);
+      --shadow-lg: 0 16px 40px rgba(30, 36, 43, 0.1);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Sticky Top Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 0.85rem 2rem;
+    }
+
+    .nav-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--brand-navy);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .pl-flag {
+      display: inline-flex;
+      flex-direction: column;
+      width: 22px;
+      height: 14px;
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid rgba(0,0,0,0.15);
+    }
+    .pl-flag span:first-child { background: #FFFFFF; height: 50%; }
+    .pl-flag span:last-child { background: #DC143C; height: 50%; }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-crimson);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #162944 0%, #1B365D 55%, #4A1829 100%);
+      color: #FFFFFF;
+      padding: 4.5rem 2rem 5.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 85% 20%, rgba(197, 139, 42, 0.22), transparent 45%),
+                  radial-gradient(circle at 15% 80%, rgba(158, 27, 50, 0.28), transparent 50%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #F6D89B;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+      line-height: 1.15;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      max-width: 850px;
+    }
+
+    .hero p.subtitle {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 720px;
+      margin-bottom: 2.25rem;
+      font-weight: 300;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      max-width: 1050px;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(8px);
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-md);
+    }
+
+    .stat-pill .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.68);
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-pill .value {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .stat-pill .sub {
+      font-size: 0.78rem;
+      color: #F6D89B;
+      margin-top: 0.15rem;
+    }
+
+    /* Main Content Layout */
+    .container {
+      max-width: 1240px;
+      margin: -2.2rem auto 4rem;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 5;
+    }
+
+    .section {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      margin-bottom: 2.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.15rem;
+      margin-bottom: 1.75rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .section-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-crimson);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      color: var(--brand-navy);
+      line-height: 1.25;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      max-width: 780px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Profile Grid */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .profile-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .profile-card-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      background: var(--brand-navy-light);
+      color: var(--brand-navy);
+      margin-bottom: 0.6rem;
+    }
+
+    .profile-card h4 {
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .profile-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Alert / Callout Box */
+    .callout {
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      border-left: 4px solid var(--brand-crimson);
+      background: var(--brand-crimson-light);
+    }
+
+    .callout.gold {
+      border-left-color: var(--brand-gold);
+      background: var(--brand-gold-light);
+    }
+
+    .callout.navy {
+      border-left-color: var(--brand-navy);
+      background: var(--brand-navy-light);
+    }
+
+    .callout.emerald {
+      border-left-color: var(--brand-emerald);
+      background: var(--brand-emerald-light);
+    }
+
+    .callout-icon {
+      font-size: 1.35rem;
+      line-height: 1.2;
+    }
+
+    .callout-content h5 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      color: var(--text-primary);
+    }
+
+    .callout-content p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Tables */
+    .table-wrapper {
+      overflow-x: auto;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      margin: 1.25rem 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.88rem;
+    }
+
+    thead {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+    }
+
+    th {
+      padding: 0.9rem 1.1rem;
+      font-weight: 600;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0.95rem 1.1rem;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: top;
+      color: var(--text-primary);
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #FCFBF9;
+    }
+
+    tbody tr:hover {
+      background-color: var(--brand-navy-light);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    .badge-primary { background: var(--brand-emerald-light); color: var(--brand-emerald); }
+    .badge-secondary { background: var(--brand-gold-light); color: #8A5E14; }
+    .badge-rank { background: var(--brand-navy); color: #FFFFFF; font-weight: 700; }
+    .badge-price { background: var(--brand-crimson-light); color: var(--brand-crimson); font-weight: 600; }
+
+    /* Interactive Checklist Timeline */
+    .timeline-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg-primary);
+      padding: 0.9rem 1.25rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .progress-bar-bg {
+      flex: 1;
+      height: 10px;
+      background: #E2DDD5;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--brand-navy), var(--brand-emerald));
+      transition: width 0.3s ease;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+      border-left: 2px solid var(--border-color);
+      margin-left: 0.6rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.5rem;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.4rem;
+      transition: all 0.2s ease;
+    }
+
+    .timeline-item.completed {
+      border-color: #B7DEC9;
+      background: #F4FBF7;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2.62rem;
+      top: 1.35rem;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--brand-crimson);
+      border: 3px solid var(--bg-secondary);
+      box-shadow: 0 0 0 2px var(--brand-crimson);
+    }
+
+    .timeline-item.completed .timeline-dot {
+      background: var(--brand-emerald);
+      box-shadow: 0 0 0 2px var(--brand-emerald);
+    }
+
+    .timeline-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .timeline-date {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-crimson);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .check-label input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--brand-emerald);
+      cursor: pointer;
+    }
+
+    /* City Filter & Cards */
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-primary);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      border-color: var(--brand-navy);
+    }
+
+    .city-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .city-card {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+      background: var(--bg-primary);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .city-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.85rem;
+    }
+
+    .city-card h4 {
+      font-size: 1.2rem;
+      color: var(--brand-navy);
+    }
+
+    .city-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--brand-gold);
+    }
+
+    .city-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      background: #FFFFFF;
+      padding: 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      margin-bottom: 0.9rem;
+      font-size: 0.82rem;
+    }
+
+    .city-meta span {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.72rem;
+    }
+
+    .city-details {
+      list-style: none;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .city-details li {
+      margin-bottom: 0.45rem;
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .city-details li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--brand-crimson);
+      font-weight: bold;
+    }
+
+    /* RODO Copy Box */
+    .rodo-box {
+      background: #1E242B;
+      color: #F4F6F8;
+      padding: 1.25rem 1.5rem;
+      border-radius: var(--radius-md);
+      margin-top: 1.5rem;
+      position: relative;
+    }
+
+    .rodo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.6rem;
+      font-size: 0.8rem;
+      color: #A0AAB5;
+    }
+
+    .copy-btn {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      padding: 0.3rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .copy-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .rodo-text {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: #E2E8F0;
+    }
+
+    /* Two-Column Cards */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .info-panel {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+    }
+
+    .info-panel h4 {
+      font-size: 1.15rem;
+      color: var(--brand-navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .info-panel ul {
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .info-panel li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Interactive Budget & Income Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      background: var(--bg-primary);
+      padding: 1.5rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      margin-top: 1.25rem;
+    }
+
+    .calc-control label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 0.4rem;
+    }
+
+    .calc-control select, .calc-control input[type="range"] {
+      width: 100%;
+      padding: 0.45rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+      font-family: inherit;
+      font-size: 0.88rem;
+      background: #FFFFFF;
+    }
+
+    .calc-result {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      padding: 1.25rem;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .calc-result .big-num {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #F6D89B;
+      margin: 0.25rem 0;
+    }
+
+    /* PR Roadmap Visual */
+    .pr-flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    .pr-step {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--brand-navy);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      position: relative;
+    }
+
+    .pr-step.highlight {
+      border-top-color: var(--brand-emerald);
+      background: var(--brand-emerald-light);
+    }
+
+    .pr-step .step-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--brand-crimson);
+      margin-bottom: 0.35rem;
+    }
+
+    .pr-step h5 {
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin-bottom: 0.3rem;
+    }
+
+    .pr-step p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+    }
+
+    @media print {
+      .navbar, .filter-bar, .copy-btn, .timeline-controls { display: none !important; }
+      .section { box-shadow: none; break-inside: avoid; }
+      body { background: #FFFFFF; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">
+        <span class="pl-flag"><span></span><span></span></span>
+        POLAND 2028 PORTFOLIO DOSSIER
+      </a>
+      <div class="nav-links">
+        <a href="#profile">1. Profile</a>
+        <a href="#intakes">2. Intakes</a>
+        <a href="#timeline">3. Timeline</a>
+        <a href="#cities">4. City Rankings</a>
+        <a href="#programs">5. Programs</a>
+        <a href="#universities">6. Universities</a>
+        <a href="#finances">7. Finances</a>
+        <a href="#work-pr">8. Work & PR</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Academic &amp; Career Dossier (V2) • Republic of Poland</div>
+      <h1>Study in Poland 2028: Hotel &amp; Tourism Management</h1>
+      <p class="subtitle">
+        Complete Bachelor’s (3 Years, 180 ECTS) + Master’s (2 Years, 120 ECTS) Public University Roadmap, Ranked Student Job Hubs, Zero-Tax Earning Strategy &amp; 5-Year EU Permanent Residency Blueprint.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <div class="label">Primary Target Intake</div>
+          <div class="value">October 2028</div>
+          <div class="sub">Winter / Fall Semester</div>
+        </div>
+        <div class="stat-pill">
+          <div class="label">Degree Progression</div>
+          <div class="value">3 Yr BA + 2 Yr MA</div>
+          <div class="sub">300 Total ECTS • Public Track</div>
+        </div>
+        <div class="stat-pill">
+          <div class="label">Under-26 Tax Relief</div>
+          <div class="value">0% PIT &amp; 0% ZUS</div>
+          <div class="sub">Valid through Sept 24, 2034</div>
+        </div>
+        <div class="stat-pill">
+          <div class="label">Minimum Wage (2027)</div>
+          <div class="value">32.30 PLN / hr</div>
+          <div class="sub">Gross = Net Take-Home Pay</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Section 1: Applicant Profile -->
+    <section id="profile" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 01</span>
+          <h2 class="section-title">Applicant Profile &amp; Strategic Eligibility</h2>
+        </div>
+        <span class="badge badge-primary">100% Public University Eligible</span>
+      </div>
+      <p class="section-desc">
+        Your academic credentials—<strong>SSC GPA 3.89 (Science, 2024)</strong> and <strong>HSC GPA 4.08 (Humanities/Arts, 2026)</strong>—align directly with Polish public university admission benchmarks. Hotel &amp; Tourism Management welcomes Humanities/Arts graduates, prioritizes intercultural communication and operational hospitality over advanced calculus, and integrates mandatory paid industry training.
+      </p>
+
+      <div class="profile-grid">
+        <div class="profile-card">
+          <span class="profile-card-tag">Academic Baseline</span>
+          <h4>SSC 3.89 (2024) &amp; HSC 4.08 (2026)</h4>
+          <p>Exceeds standard Polish public university GPA 3.0+ thresholds and meets European upper-secondary equivalence via NAWA recognition.</p>
+        </div>
+        <div class="profile-card">
+          <span class="profile-card-tag">Age &amp; Tax Advantage</span>
+          <h4>Born Sept 24, 2008 (Age 20 in Oct 2028)</h4>
+          <p>Qualifies for Poland’s <em>Ulga dla młodych</em> (0% Personal Income Tax up to 85,528 PLN/yr) through <strong>Sept 24, 2034</strong>—covering your entire BA and most of your MA.</p>
+        </div>
+        <div class="profile-card">
+          <span class="profile-card-tag">Language Target</span>
+          <h4>IELTS Academic 6.5 (Feb 2027)</h4>
+          <p>Satisfies B2 English admission requirements across top public universities (minimum 6.0 overall; 5.5+ sub-bands) and strengthens consular visa credibility.</p>
+        </div>
+        <div class="profile-card">
+          <span class="profile-card-tag">Degree Sequence</span>
+          <h4>BA (180 ECTS) + MA (120 ECTS)</h4>
+          <p>Full 5-year European Bologna progression qualifying you for international hotel management roles and accruing 2.5 years toward EU Permanent Residency.</p>
+        </div>
+        <div class="profile-card">
+          <span class="profile-card-tag">Environment &amp; Culture</span>
+          <h4>Historic Walkable Cities</h4>
+          <p>Preserved medieval market squares, Gothic towers, and riverfront promenades in Kraków, Wrocław, Gdańsk, and Poznań with top EU safety ratings.</p>
+        </div>
+        <div class="profile-card">
+          <span class="profile-card-tag">Halal &amp; Deen Infrastructure</span>
+          <h4>Mosques &amp; Halal Markets</h4>
+          <p>Active Islamic Cultural Centres, Friday Jumu'ah prayers, and accessible halal grocery/dining options across Warsaw, Wrocław, Kraków, Gdańsk, and Poznań.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Intakes & Deadlines -->
+    <section id="intakes" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 02</span>
+          <h2 class="section-title">Highlighted Intakes &amp; Online Application Deadlines</h2>
+        </div>
+        <span class="badge badge-secondary">Priority Window: Mar 31 – Apr 30, 2028</span>
+      </div>
+      <p class="section-desc">
+        Online application portals (<strong>IRK / ERK / DreamApply</strong>) for Polish public universities open between January and March 2028. Applying during the Priority Non-EU Window secures early conditional offers and subsidized university dormitory rooms, leaving a safe 4–5 month runway for visa processing.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Intake Stream</th>
+              <th>Status &amp; Suitability</th>
+              <th>Portals Open</th>
+              <th>Priority Non-EU Deadline</th>
+              <th>Final Closing &amp; Visa Buffer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Winter / Fall 2028</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">October 2028 Start</span></td>
+              <td><span class="badge badge-primary">PRIMARY TARGET</span><br>100% English BA choices, full dorm allocations, Erasmus+ access &amp; peak hiring.</td>
+              <td><strong>Jan – Mar 2028</strong><br>(UW &amp; UWr open Jan/Feb; UEK &amp; AWFiS open Feb/Mar)</td>
+              <td><strong>Mar 31 – Apr 30, 2028</strong><br>(Best window for dorm allocation &amp; early offer)</td>
+              <td><strong>May 15 – Jul 15, 2028</strong><br>(Pay tuition by May/June 2028 for June/July visa slot)</td>
+            </tr>
+            <tr>
+              <td><strong>Summer / Spring 2028</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Feb / March 2028 Start</span></td>
+              <td><span class="badge badge-secondary">CONTINGENCY ONLY</span><br>Extremely narrow English BA list; mostly Master's cohorts.</td>
+              <td><strong>Oct – Nov 2027</strong></td>
+              <td><strong>Dec 15, 2027</strong></td>
+              <td><strong>Jan 15, 2028</strong><br>(Tight visa turnaround for non-EU applicants)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <div class="callout-icon">🛂</div>
+        <div class="callout-content">
+          <h5>Visa Scheduling Advisory (Bangladesh / South Asia Consular Queue)</h5>
+          <p>Non-EU applicants must submit university applications <strong>5–6 months ahead</strong> of class start. Securing an <strong>e-konsulat / VFS Global</strong> student visa slot from Bangladesh requires <strong>1–3 months</strong> of active queue monitoring, plus <strong>15–30 working days</strong> for consular processing after biometrics. Complete tuition payment no later than May/June 2028.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Preparation Timeline -->
+    <section id="timeline" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 03</span>
+          <h2 class="section-title">Step-by-Step Preparation Timeline (2027–2028)</h2>
+        </div>
+        <span class="badge badge-navy" style="background:var(--brand-navy-light);color:var(--brand-navy);">Interactive Action Tracker</span>
+      </div>
+
+      <div class="timeline-controls">
+        <div class="progress-wrap">
+          <strong style="font-size:0.85rem;color:var(--brand-navy);">Readiness Progress:</strong>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progressBar"></div>
+          </div>
+          <span id="progressText" class="mono" style="font-size:0.85rem;font-weight:700;">0% (0/8)</span>
+        </div>
+        <button class="filter-btn" onclick="resetChecklist()" style="font-size:0.78rem;">Reset Progress</button>
+      </div>
+
+      <div class="timeline" id="timelineList">
+        <div class="timeline-item" data-step="1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">End of January 2027 • Phase 1</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>Board Correction, NID Application &amp; Official HSC Transcript</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Complete mother's name correction with the Education Board, apply for National Identity Card (NID), and collect official HSC Certificate &amp; Transcript (GPA 4.08). <em>Output: Clean HSC Transcript &amp; NID token.</em>
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">Mid-February 2027 • Phase 2</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>10-Year International e-Passport Issuance</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Receive 10-year Machine Readable / e-Passport (valid well past 2031). Double-check that all name spellings match your SSC/HSC boards and NID identically.
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">End of February 2027 • Phase 3</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>IELTS Academic Examination (Target: Band 6.5)</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Sit for official IELTS Academic targeting Overall Band 6.5 (minimum 6.0 overall, no sub-band below 5.5). <em>Output: Official IELTS Academic Test Report Form (TRF).</em>
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="4">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">March – June 2027 • Phase 4</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>Dhaka Legal Attestations &amp; Mandatory NAWA Recognition</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Complete full attestation chain (Education Board → Ministry of Education → MOFA in Dhaka) and submit dossier for <strong>Informacja NAWA</strong> written recognition statement (takes ~60–90 days).
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="5">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">July – December 2027 • Phase 5</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>Structured Gap-Year Experience &amp; Bank Account Seasoning</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Build verifiable hospitality, front-desk, or customer-service experience to justify the 2026–2028 study interval, while establishing a steady, transparent 6-month bank balance profile.
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="6">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">January – April 2028 • Phase 6</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>Online Public University Applications (IRK / ERK Portals)</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Register immediately upon portal opening; upload attested records, NAWA statement, and IELTS TRF; pay €18–€27 registration fees during the Mar 31 – Apr 30 priority window.
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="7">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">May – August 2028 • Phase 7</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>1st-Year Tuition Payment, Housing Certificate &amp; Type-D Visa</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Pay 1st-year tuition upfront, obtain official Acceptance Letter (<em>Zaświadczenie</em>) and 12-month dorm/housing certificate, and attend VFS Global / Embassy visa biometrics.
+          </p>
+        </div>
+
+        <div class="timeline-item" data-step="8">
+          <div class="timeline-dot"></div>
+          <div class="timeline-top">
+            <span class="timeline-date">October 2028 • Phase 8</span>
+            <label class="check-label"><input type="checkbox" onchange="updateProgress()"> Mark Complete</label>
+          </div>
+          <h4>Arrival in Poland, Matriculation &amp; PESEL Registration</h4>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.3rem;">
+            Fly to Poland, complete on-campus university enrollment, obtain student ID (<em>mLegitymacja</em> for 50% transit discount), PESEL number, Polish bank account, and begin Bachelor's studies.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Ranked Polish Cities -->
+    <section id="cities" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 04</span>
+          <h2 class="section-title">Ranked Polish Cities for Student Part-Time Jobs</h2>
+        </div>
+        <span class="badge badge-primary">English-Only Job Hubs + Halal Infrastructure</span>
+      </div>
+      <p class="section-desc">
+        Choosing the right city balances English-speaking job density against monthly living expenses. Filter by priority below to compare Poland's top 6 international student hubs.
+      </p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterCities('all', this)">All 6 Hubs</button>
+        <button class="filter-btn" onclick="filterCities('top-jobs', this)">Highest English Job Density</button>
+        <button class="filter-btn" onclick="filterCities('tourism', this)">Hospitality &amp; Tourism Focus</button>
+        <button class="filter-btn" onclick="filterCities('budget', this)">Most Budget-Friendly</button>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank &amp; City</th>
+              <th>Primary English Job Sectors</th>
+              <th>Monthly Living</th>
+              <th>Net Student Wage</th>
+              <th>Mosques &amp; Community</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge badge-rank">#1</span> <strong>Warsaw</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Capital Hub</span></td>
+              <td>4- &amp; 5-Star Hotels (Marriott, Hilton, Raffles), Corporate BPO/SSC (PwC, Citi), Delivery, Warehouses</td>
+              <td><strong>3,000 – 4,500 PLN</strong></td>
+              <td><strong>32.30 – 38.00 PLN/hr</strong></td>
+              <td>Largest Muslim community in Poland, purpose-built mosques, wide halal dining</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-rank">#2</span> <strong>Wrocław</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Best Overall Balance</span></td>
+              <td>BPO Hubs (Google, Amazon, Credit Suisse), Tech Support, Hospitality, E-Commerce Fulfillment</td>
+              <td><strong>2,300 – 3,200 PLN</strong></td>
+              <td><strong>32.30 – 35.00 PLN/hr</strong></td>
+              <td>130k+ students, 100+ bridges, Islamic Cultural &amp; Educational Centre (MCKO)</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-rank">#3</span> <strong>Kraków</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Tourism Epicenter</span></td>
+              <td>Tourism Agencies, Heritage Hotels, Boutique Hostels, Cafes &amp; Bistros, Event Spaces</td>
+              <td><strong>2,500 – 3,500 PLN</strong></td>
+              <td><strong>32.30 – 34.50 PLN/hr</strong></td>
+              <td>Poland's #1 tourist hub, Wawel Castle, Islamic Centre of Kraków</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-rank">#4</span> <strong>Gdańsk</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Tri-City Coast</span></td>
+              <td>Resort Hospitality (Gdańsk–Sopot–Gdynia), Baltic Port Logistics, Shared Services</td>
+              <td><strong>2,400 – 3,400 PLN</strong></td>
+              <td><strong>32.30 – 34.00 PLN/hr</strong></td>
+              <td>Hanseatic brick Gothic Old Town, coastal resorts, dedicated Gdańsk Mosque</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-rank">#5</span> <strong>Poznań</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Trade &amp; Budget Hub</span></td>
+              <td>International Trade Fairs (MTP), Exhibition Staging, Logistics Depots, Food Delivery</td>
+              <td><strong>2,200 – 3,000 PLN</strong></td>
+              <td><strong>32.30 – 33.50 PLN/hr</strong></td>
+              <td>Renaissance Old Market, historic Muslim Cultural Center on Biedrzyckiego St.</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-rank">#6</span> <strong>Łódź &amp; Lublin</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Lowest Cost Hubs</span></td>
+              <td>Regional Logistics Hubs, Warehouses, Delivery Platforms, Freelance/Tutoring</td>
+              <td><strong>1,900 – 2,600 PLN</strong></td>
+              <td><strong>32.30 – 33.00 PLN/hr</strong></td>
+              <td>Lowest rent in Poland (dorms 450–650 PLN); Lublin features a medieval Old Town</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Detailed City Cards -->
+      <div class="city-grid" id="cityCards">
+        <div class="city-card" data-category="top-jobs tourism">
+          <div>
+            <div class="city-card-header">
+              <div>
+                <span class="city-tag">RANK #1 • CAPITAL ADVANTAGE</span>
+                <h4>Warsaw</h4>
+              </div>
+              <span class="badge badge-price">3,000–4,500 PLN/mo</span>
+            </div>
+            <div class="city-meta">
+              <div><span>Private Room Rent</span><strong>1,600–2,200 PLN</strong></div>
+              <div><span>Net Hourly Pay</span><strong>32.30–38.00 PLN</strong></div>
+            </div>
+            <ul class="city-details">
+              <li>Highest density of English-only entry-level roles in multinational BPOs and flagship 5-star hotels.</li>
+              <li>Reconstructed UNESCO Old Town, metro/tram network, and central European rail/flight hub.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="city-card" data-category="top-jobs budget">
+          <div>
+            <div class="city-card-header">
+              <div>
+                <span class="city-tag">RANK #2 • BEST OVERALL BALANCE</span>
+                <h4>Wrocław ("The Meeting Place")</h4>
+              </div>
+              <span class="badge badge-primary">2,300–3,200 PLN/mo</span>
+            </div>
+            <div class="city-meta">
+              <div><span>Private Room Rent</span><strong>1,200–1,600 PLN</strong></div>
+              <div><span>Net Hourly Pay</span><strong>32.30–35.00 PLN</strong></div>
+            </div>
+            <ul class="city-details">
+              <li>Major European tech &amp; outsourcing hub with strong student dorm availability and balanced rent.</li>
+              <li>100+ bridges, Gothic market square, 130,000+ students, and active MCKO Islamic Centre.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="city-card" data-category="tourism">
+          <div>
+            <div class="city-card-header">
+              <div>
+                <span class="city-tag">RANK #3 • HOSPITALITY EPICENTER</span>
+                <h4>Kraków</h4>
+              </div>
+              <span class="badge badge-secondary">2,500–3,500 PLN/mo</span>
+            </div>
+            <div class="city-meta">
+              <div><span>Private Room Rent</span><strong>1,300–1,800 PLN</strong></div>
+              <div><span>Net Hourly Pay</span><strong>32.30–34.50 PLN</strong></div>
+            </div>
+            <ul class="city-details">
+              <li>Unmatched tourism industry footprint—ideal for direct hotel, hostel, and tour agency experience.</li>
+              <li>Home to Wawel Royal Castle and Europe's largest intact medieval market square.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="city-card" data-category="tourism">
+          <div>
+            <div class="city-card-header">
+              <div>
+                <span class="city-tag">RANK #4 • BALTIC TRI-CITY COAST</span>
+                <h4>Gdańsk (Gdańsk–Sopot–Gdynia)</h4>
+              </div>
+              <span class="badge badge-secondary">2,400–3,400 PLN/mo</span>
+            </div>
+            <div class="city-meta">
+              <div><span>Living Cost</span><strong>2,400–3,400 PLN</strong></div>
+              <div><span>Net Hourly Pay</span><strong>32.30–34.00 PLN</strong></div>
+            </div>
+            <ul class="city-details">
+              <li>Driven by Baltic maritime port logistics and booming summer coastal resort hospitality.</li>
+              <li>Features brick Gothic Hanseatic architecture, beaches, and a dedicated Gdańsk Mosque.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="city-card" data-category="budget">
+          <div>
+            <div class="city-card-header">
+              <div>
+                <span class="city-tag">RANK #5 • TRADE &amp; EXHIBITION HUB</span>
+                <h4>Poznań</h4>
+              </div>
+              <span class="badge badge-primary">2,200–3,000 PLN/mo</span>
+            </div>
+            <div class="city-meta">
+              <div><span>Living Cost</span><strong>2,200–3,000 PLN</strong></div>
+              <div><span>Net Hourly Pay</span><strong>32.30–33.50 PLN</strong></div>
+            </div>
+            <ul class="city-details">
+              <li>Home to Poznań International Fair (MTP), generating steady event &amp; exhibition support jobs.</li>
+              <li>Positioned midway between Warsaw and Berlin with budget-friendly rent and transit.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="city-card" data-category="budget">
+          <div>
+            <div class="city-card-header">
+              <div>
+                <span class="city-tag">RANK #6 • LOWEST COST HUBS</span>
+                <h4>Łódź &amp; Lublin</h4>
+              </div>
+              <span class="badge badge-primary">1,900–2,600 PLN/mo</span>
+            </div>
+            <div class="city-meta">
+              <div><span>Dorm Rent</span><strong>450–650 PLN/mo</strong></div>
+              <div><span>Net Hourly Pay</span><strong>32.30–33.00 PLN</strong></div>
+            </div>
+            <ul class="city-details">
+              <li>Lowest rent and daily expenses among Polish academic hubs; jobs center on logistics &amp; delivery.</li>
+              <li>Lublin offers a quiet, academic-focused setting with a preserved medieval Old Town.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job Portals & RODO -->
+      <div class="callout navy" style="margin-top:1.75rem;">
+        <div class="callout-icon">💼</div>
+        <div class="callout-content">
+          <h5>Top Polish Job Portals &amp; 1-Page CV Standard</h5>
+          <p>Apply directly via <strong>Pracuj.pl</strong> (Poland's #1 job board), <strong>LinkedIn Jobs</strong>, <strong>Indeed Poland</strong>, <strong>OLX.pl</strong> (local hospitality/logistics), and <strong>EnglishJobs.pl</strong>. Polish employers expect a clean <strong>1-page CV</strong> with the mandatory statutory RODO consent clause at the footer.</p>
+        </div>
+      </div>
+
+      <div class="rodo-box">
+        <div class="rodo-header">
+          <span>MANDATORY POLISH CV DATA PROTECTION CLAUSE (RODO)</span>
+          <button class="copy-btn" onclick="copyRodo(this)">Copy RODO Clause</button>
+        </div>
+        <div class="rodo-text" id="rodoText">Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji (zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych oraz zgodnie z RODO).</div>
+      </div>
+    </section>
+
+    <!-- Section 5: Program Structure & Erasmus+ -->
+    <section id="programs" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 05</span>
+          <h2 class="section-title">Program Structure, Arts Fit &amp; Paid Erasmus+ Internships</h2>
+        </div>
+        <span class="badge badge-primary">480–960 Mandatory Practical Hours</span>
+      </div>
+
+      <div class="two-col">
+        <div class="info-panel">
+          <h4>🎓 Bologna Degree Sequence (300 ECTS)</h4>
+          <ul>
+            <li><strong>Bachelor's Degree (Licencjat / BA):</strong> 3 Years | 6 Semesters | 180 ECTS. Focuses on core hospitality operations, front-office systems (Opera PMS, Amadeus GDS), guest experience, and tourism economics.</li>
+            <li><strong>Master's Degree (Magister / MA):</strong> 2 Years | 4 Semesters | 120 ECTS. Centers on strategic hotel management, resort asset planning, revenue optimization, and international tourism policy.</li>
+            <li><strong>Why It Suits Humanities / Arts:</strong> Replaces heavy calculus with operational management, marketing, intercultural communication, and service leadership.</li>
+            <li><strong>Alternative Low-Math Tracks:</strong> International Relations &amp; European Studies, English Philology / Applied Linguistics, Cultural Heritage &amp; Media Management.</li>
+          </ul>
+        </div>
+
+        <div class="info-panel" style="background:var(--brand-gold-light);border-color:#E7D3AD;">
+          <h4>☀️ Paid Summer Erasmus+ Hotel Traineeships</h4>
+          <ul>
+            <li><strong>Mandatory Curriculum Placements:</strong> Degrees integrate <strong>480 to 960 hours</strong> of registered practical placements across partner hotel groups and tourism bureaus.</li>
+            <li><strong>European Resort Destinations:</strong> Complete subsidized 2–3 month summer placements in <strong>Spain, Greece, Cyprus, Malta, and Germany</strong>.</li>
+            <li><strong>EU Mobility Grant:</strong> <strong>€600 – €750 / month</strong> (tax-free EU funding).</li>
+            <li><strong>Host Hotel Stipend + Perks:</strong> <strong>€400 – €800 / month</strong> salary plus complimentary on-site accommodation and meals—allowing students to net <strong>€1,000–€1,500+</strong> in savings over summer while earning ECTS credits.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Top Public Universities -->
+    <section id="universities" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 06</span>
+          <h2 class="section-title">Top Public Universities in Poland: Tuition &amp; Criteria</h2>
+        </div>
+        <span class="badge badge-primary">Automatic Work-Permit Exemption</span>
+      </div>
+      <p class="section-desc">
+        Full-time enrollment at a Polish Public University guarantees automatic exemption from work permits and maximum embassy visa reliability. Compare direct English-taught Bachelor's tracks and two-stage Bachelor's + Master's public pathways below.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Public University &amp; City</th>
+              <th>English-Taught Program Track</th>
+              <th>Annual Tuition (Non-EU)</th>
+              <th>Admission Criteria &amp; Prerequisites</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>University of Wrocław (UWr)</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Wrocław • Public</span></td>
+              <td><strong>MA:</strong> Geography: Tourism &amp; Hospitality (2 Yr)<br><strong>BA:</strong> Culture, Thought &amp; Humanity / Business (3 Yr)</td>
+              <td><strong>€3,900 / yr</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">(+ €23 reg. fee)</span></td>
+              <td>HSC + NAWA statement, IELTS 6.0–6.5 (B2), secondary transcript assessment</td>
+            </tr>
+            <tr>
+              <td><strong>Kraków Univ. of Economics (UEK)</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Kraków • Public</span></td>
+              <td><strong>MA:</strong> International Tourism Management (2 Yr)<br><strong>BA:</strong> International Business (3 Yr)</td>
+              <td><strong>€2,500 – €3,200 / yr</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">(+ 85 PLN reg. fee)</span></td>
+              <td>HSC + NAWA statement, IELTS 6.0+, secondary GPA evaluation</td>
+            </tr>
+            <tr>
+              <td><strong>AWF Kraków</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Kraków • Public</span></td>
+              <td><strong>MA:</strong> Tourism and Recreation (2 Yr English)<br><span style="font-size:0.78rem;color:var(--text-muted);">(BA track is Polish-taught)</span></td>
+              <td><strong>€2,000 – €2,600 / yr</strong></td>
+              <td>HSC/BA + NAWA statement, IELTS 6.0 minimum</td>
+            </tr>
+            <tr>
+              <td><strong>Warsaw Univ. of Life Sciences (SGGW)</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Warsaw • Public</span></td>
+              <td><strong>BA:</strong> Tourism and Recreation / International Tourism (3 Yr — verify full-time intake)</td>
+              <td><strong>~13,000 PLN / yr</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">(~€3,000 / yr)</span></td>
+              <td>HSC + NAWA statement, IELTS 6.0, Geography/History/English grade assessment</td>
+            </tr>
+            <tr>
+              <td><strong>University of Warsaw (UW)</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Warsaw • #1 Ranked Public</span></td>
+              <td><strong>BA:</strong> Liberal Arts &amp; Sciences / International Relations (3 Yr) feeding into Tourism MA</td>
+              <td><strong>€2,500 – €3,500 / yr</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">(+ 85 PLN reg. fee)</span></td>
+              <td>Competitive HSC, NAWA statement, IELTS 6.5+, online admissions interview</td>
+            </tr>
+            <tr>
+              <td><strong>AWFiS Gdańsk</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Gdańsk • Public</span></td>
+              <td><strong>Bachelor in Tourism and Hospitality</strong><br><span class="badge badge-primary">3 Yr • 100% English Direct Track</span></td>
+              <td><strong>€2,500 – €2,600 / yr</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">(+ €18 reg. fee)</span></td>
+              <td>HSC + NAWA statement, IELTS 6.0+, secondary ranking score</td>
+            </tr>
+            <tr>
+              <td><strong>UMCS Lublin</strong><br><span style="color:var(--text-muted);font-size:0.8rem;">Lublin • Public</span></td>
+              <td><strong>Bachelor in Tourism Management</strong><br><span class="badge badge-primary">3 Yr • 100% English Direct Track</span></td>
+              <td><strong>€1,800 – €2,200 / yr</strong></td>
+              <td>HSC + NAWA statement, IELTS 6.0+ overall score</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two-col" style="margin-top:1.25rem;">
+        <div class="callout emerald" style="margin:0;">
+          <div class="callout-icon">🛤️</div>
+          <div class="callout-content">
+            <h5>Pathway A: Direct Tourism Track &amp; Master's Upgrade</h5>
+            <p>Complete a 3-year English-taught Bachelor's in Tourism at <strong>AWFiS Gdańsk</strong> or <strong>UMCS Lublin</strong> (€1,800–€2,600/yr), then advance to the 2-year English Master's in Tourism Management at <strong>UWr (Wrocław)</strong> or <strong>UEK (Kraków)</strong>.</p>
+          </div>
+        </div>
+        <div class="callout navy" style="margin:0;">
+          <div class="callout-icon">🏛️</div>
+          <div class="callout-content">
+            <h5>Pathway B: Single-City Continuity (Wrocław)</h5>
+            <p>Enroll directly in an English-taught BA (e.g., <em>Culture, Thought &amp; Humanity</em>) at the <strong>University of Wrocław</strong> from Year 1, then seamlessly progress into UWr's specialized <strong>MA in Geography: Tourism &amp; Hospitality</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Living Expenses & Visa Financial Proof -->
+    <section id="finances" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 07</span>
+          <h2 class="section-title">Living Expenses, Visa Financial Proof &amp; Scholarships</h2>
+        </div>
+        <span class="badge badge-secondary">Est. Monthly Living: €450 – €650</span>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Monthly Living Category</th>
+              <th>Monthly (EUR)</th>
+              <th>Monthly (PLN)</th>
+              <th>Budgeting Guidance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>University Dormitory (Shared)</strong></td>
+              <td>€130 – €220</td>
+              <td>550 – 950 PLN</td>
+              <td>Subsidized on-campus housing; utilities &amp; high-speed internet included</td>
+            </tr>
+            <tr>
+              <td><strong>Private Shared Apartment (Single Room)</strong></td>
+              <td>€280 – €450</td>
+              <td>1,200 – 1,950 PLN</td>
+              <td>Off-campus single bedroom in a shared flat (varies by city center proximity)</td>
+            </tr>
+            <tr>
+              <td><strong>Food &amp; Halal Groceries</strong></td>
+              <td>€150 – €220</td>
+              <td>650 – 950 PLN</td>
+              <td>Home cooking via Biedronka, Lidl, and local halal meat/grocery markets</td>
+            </tr>
+            <tr>
+              <td><strong>Student Transit, SIM &amp; Misc.</strong></td>
+              <td>€52 – €78</td>
+              <td>220 – 340 PLN</td>
+              <td>Includes statutory 50% student transit discount (<em>mLegitymacja</em>) &amp; mobile data</td>
+            </tr>
+            <tr style="background:var(--brand-navy-light);font-weight:700;">
+              <td><strong>TOTAL ESTIMATED MONTHLY LIVING</strong></td>
+              <td><strong>€450 – €650</strong></td>
+              <td><strong>1,950 – 2,800 PLN</strong></td>
+              <td><strong>Annual living total: ~€5,400 – €7,800 / year</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two-col" style="margin-top:1.5rem;">
+        <div class="info-panel">
+          <h4>🏦 Upfront Consular Visa Financial Proof</h4>
+          <ul>
+            <li><strong>100% Paid 1st-Year Tuition:</strong> Official bank transfer receipt + university enrollment confirmation (<em>Zaświadczenie</em>).</li>
+            <li><strong>Statutory Maintenance Funds:</strong> 776 PLN/month × 12 months = <strong>9,312 PLN (~€2,150)</strong>.</li>
+            <li><strong>Return Travel Reserve:</strong> Dedicated <strong>2,500 PLN (~€580)</strong> repatriation fund.</li>
+            <li><strong>12-Month Accommodation:</strong> Prepaid dorm receipt or 12-month lease + matching rent funds.</li>
+            <li><strong>Recommended Liquid Balance:</strong> Maintain a clean 3–6 month bank balance of <strong>€4,000 – €5,000 (~5.5–7.0 Lakh BDT)</strong> without sudden unexplained deposits, plus <strong>€200</strong> visa fee &amp; <strong>€150–€350</strong> annual medical insurance (€30,000 coverage).</li>
+          </ul>
+        </div>
+
+        <div class="info-panel">
+          <h4>🏅 Merit Scholarships &amp; Self-Funding Reality</h4>
+          <ul>
+            <li><strong>Year 1 Baseline:</strong> Plan Year 1 as self-funded (government awards like NAWA Banach primarily target STEM/economic Master's tracks).</li>
+            <li><strong>Rector's Merit Scholarship (Year 2+):</strong> Students ranking in the <strong>top 5–10%</strong> of their faculty by Year 1 GPA earn <strong>700 – 1,200 PLN/month (€150–€250)</strong> for the 9–10 month academic year.</li>
+            <li><strong>Summer Earnings Offset:</strong> Combining part-time academic-year work (0% tax under 26) with full-time summer or Erasmus+ placements comfortably covers Year 2+ living and tuition expenses.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Tax-Free Work, Interactive Calculator & PR Pathway -->
+    <section id="work-pr" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-num">Section 08</span>
+          <h2 class="section-title">Tax-Free Student Work, Post-Study Visa &amp; 5-Year PR Pathway</h2>
+        </div>
+        <span class="badge badge-primary">Gross Pay = Net Pay (Under 26)</span>
+      </div>
+
+      <div class="callout emerald">
+        <div class="callout-icon">💸</div>
+        <div class="callout-content">
+          <h5>Work Permit Exemption &amp; Dual Zero-Tax Advantage (PIT + ZUS = 0%)</h5>
+          <p>Full-time students at Polish public universities need <strong>no separate work permit</strong> and face <strong>no statutory weekly hour cap</strong> (typically 20–30 hrs/week during semesters and 40+ hrs/week in summer). Under age 26 on an <em>umowa zlecenie</em> contract, you pay <strong>0% Personal Income Tax (PIT)</strong> and <strong>0% Social Security (ZUS)</strong>—meaning 100% of your gross hourly wage lands in your bank account.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Student Income vs. Living Calculator -->
+      <h4 style="margin-top:1.75rem;color:var(--brand-navy);">📊 Interactive Student Take-Home Pay &amp; Savings Estimator (Under-26 0% Tax)</h4>
+      <div class="calc-grid">
+        <div class="calc-control">
+          <label for="hoursRange">Weekly Work Hours: <strong id="hoursVal">25</strong> hrs/wk</label>
+          <input type="range" id="hoursRange" min="10" max="45" value="25" oninput="calculateNet()">
+          <span style="font-size:0.74rem;color:var(--text-muted);">Term: 20–30h | Summer: 40h+</span>
+        </div>
+        <div class="calc-control">
+          <label for="wageSelect">Hourly Wage (2027 Baseline)</label>
+          <select id="wageSelect" onchange="calculateNet()">
+            <option value="32.30">32.30 PLN/hr (2027 Min. Wage)</option>
+            <option value="34.50" selected>34.50 PLN/hr (Avg. Hospitality/BPO)</option>
+            <option value="38.00">38.00 PLN/hr (Warsaw / Tipped Role)</option>
+          </select>
+        </div>
+        <div class="calc-control">
+          <label for="rentSelect">Monthly Living Tier</label>
+          <select id="rentSelect" onchange="calculateNet()">
+            <option value="2100">2,100 PLN (Dorm + Budget City)</option>
+            <option value="2650" selected>2,650 PLN (Wrocław / Kraków Avg.)</option>
+            <option value="3600">3,600 PLN (Warsaw Private Room)</option>
+          </select>
+        </div>
+        <div class="calc-result">
+          <span style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.05em;opacity:0.8;">Est. Net Monthly Take-Home</span>
+          <div class="big-num" id="netPayOut">3,735 PLN</div>
+          <span style="font-size:0.82rem;" id="netSavingsOut">Est. Monthly Surplus: +1,085 PLN (~€250)</span>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:1.75rem;">
+        <div class="info-panel">
+          <h4>🗣️ English-Only vs. Polish Language Career Progression</h4>
+          <ul>
+            <li><strong>Year 1 (English-Only Roles):</strong> Accessible in 4- and 5-star hotel back-of-house operations (housekeeping, culinary prep, banquet logistics), hostels, delivery platforms (Glovo, Wolt, UberEats), warehouses, and multinational BPO support hubs.</li>
+            <li><strong>Year 2+ (A2/B1 Polish Upgrade):</strong> Learning conversational Polish during Year 1 unlocks front-desk reception, concierge, tour coordination, and guest relations roles with higher base pay and tips.</li>
+          </ul>
+        </div>
+        <div class="info-panel">
+          <h4>🛂 9-Month Post-Study Work (PSW) Visa</h4>
+          <ul>
+            <li><strong>Job-Seeker Residence Permit:</strong> Upon graduating from a Polish university, you qualify for a <strong>9-month Temporary Residence Permit</strong> to secure full-time employment or launch a business.</li>
+            <li><strong>Labor Market Test Exemption:</strong> Polish degree holders are legally exempt from the labor market test (<em>test rynku pracy</em>), allowing direct conversion to a 1–3 year Temporary Residence &amp; Work Permit.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 5-Year Permanent Residency Visual Flow -->
+      <h4 style="margin-top:2rem;color:var(--brand-navy);">🇪🇺 5-Year EU Long-Term / Permanent Residency (PR) Calculation</h4>
+      <div class="pr-flow">
+        <div class="pr-step">
+          <div class="step-tag">Stage 1 • Years 1–3</div>
+          <h5>3-Year Bachelor's (BA)</h5>
+          <p>Student residence counts at <strong>50% value</strong> → Credited as <strong>1.5 Years</strong> toward PR.</p>
+        </div>
+        <div class="pr-step">
+          <div class="step-tag">Stage 2 • Years 4–5</div>
+          <h5>2-Year Master's (MA)</h5>
+          <p>Student residence counts at <strong>50% value</strong> → Credited as <strong>1.0 Year</strong> toward PR (2.5 yrs cumulative).</p>
+        </div>
+        <div class="pr-step">
+          <div class="step-tag">Stage 3 • Years 6–8</div>
+          <h5>2.5 Yrs Full-Time Work</h5>
+          <p>Via 9-month PSW → Work Permit (100% credit) → Bridges remaining <strong>2.5 Years</strong> to reach 5.0 years.</p>
+        </div>
+        <div class="pr-step highlight">
+          <div class="step-tag" style="color:var(--brand-emerald);">Milestone • 5.0 Years Credited</div>
+          <h5>EU Long-Term PR Eligible</h5>
+          <p>Requires 5 yrs legal stay, 3 yrs stable income, housing lease/title &amp; <strong>State B1 Polish Certificate</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Study in Poland 2028: Academic &amp; Career Portfolio Dossier (V2)</strong> • Prepared for October 2028 Winter/Fall Intake</p>
+    <p style="margin-top:0.35rem;font-size:0.78rem;">Hotel &amp; Tourism Management Public University Roadmap • Republic of Poland</p>
+  </footer>
+
+  <script>
+    // Interactive Checklist Progress with LocalStorage
+    function updateProgress() {
+      const checkboxes = document.querySelectorAll('#timelineList input[type="checkbox"]');
+      let checkedCount = 0;
+      checkboxes.forEach((cb, index) => {
+        const item = cb.closest('.timeline-item');
+        if (cb.checked) {
+          checkedCount++;
+          item.classList.add('completed');
+          localStorage.setItem('pl2028_step_' + index, 'true');
+        } else {
+          item.classList.remove('completed');
+          localStorage.removeItem('pl2028_step_' + index);
+        }
+      });
+      const pct = Math.round((checkedCount / checkboxes.length) * 100);
+      document.getElementById('progressBar').style.width = pct + '%';
+      document.getElementById('progressText').textContent = `${pct}% (${checkedCount}/${checkboxes.length})`;
+    }
+
+    function resetChecklist() {
+      const checkboxes = document.querySelectorAll('#timelineList input[type="checkbox"]');
+      checkboxes.forEach((cb, index) => {
+        cb.checked = false;
+        localStorage.removeItem('pl2028_step_' + index);
+      });
+      updateProgress();
+    }
+
+    // Load saved checklist state
+    window.addEventListener('DOMContentLoaded', () => {
+      const checkboxes = document.querySelectorAll('#timelineList input[type="checkbox"]');
+      checkboxes.forEach((cb, index) => {
+        if (localStorage.getItem('pl2028_step_' + index) === 'true') {
+          cb.checked = true;
+        }
+      });
+      updateProgress();
+      calculateNet();
+    });
+
+    // City Filter
+    function filterCities(category, btn) {
+      document.querySelectorAll('.filter-bar .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cards = document.querySelectorAll('#cityCards .city-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category.includes(category)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Copy RODO Clause
+    function copyRodo(btn) {
+      const text = document.getElementById('rodoText').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = orig, 2000);
+      });
+    }
+
+    // Interactive Take-Home Pay Calculator (4.33 weeks/month)
+    function calculateNet() {
+      const hours = parseFloat(document.getElementById('hoursRange').value);
+      const wage = parseFloat(document.getElementById('wageSelect').value);
+      const living = parseFloat(document.getElementById('rentSelect').value);
+      document.getElementById('hoursVal').textContent = hours;
+
+      const monthlyNet = Math.round(hours * 4.33 * wage);
+      const surplus = monthlyNet - living;
+      const eurSurplus = Math.round(surplus / 4.3);
+
+      document.getElementById('netPayOut').textContent = monthlyNet.toLocaleString() + ' PLN';
+      const sign = surplus >= 0 ? '+' : '';
+      document.getElementById('netSavingsOut').textContent =
+        `Est. Monthly Balance: ${sign}${surplus.toLocaleString()} PLN (~${sign}€${eurSurplus})`;
+    }
+  </script>
+</body>
+</html>
